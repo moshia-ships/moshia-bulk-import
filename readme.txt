@@ -82,6 +82,7 @@ Up to 10 products per batch to prevent timeouts on shared hosting and avoid hitt
 
 = 1.1.2 =
 * Compatibility: fixed PHP 8.0 and PHP 8.1 fatal parse error on AI provider connection checks (`bool|\WP_Error` instead of PHP 8.2's `true|\WP_Error`).
+
 = 1.1.1 =
 * Action Scheduler reliability: automatically unschedules pending background actions when a product finishes or fails permanently, preventing leftover past-due notices and double API calls on bulk regenerations.
 * Settings: added a zero-token **Test API Connection** button to verify your API key and selected model before importing, plus guided 60-second Gemini free-tier setup hints.
