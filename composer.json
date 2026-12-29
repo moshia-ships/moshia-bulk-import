@@ -1,0 +1,16 @@
+{
+    "name": "moshia/moshia-bulk-import",
+    "description": "Bulk import plain-text product lists into WooCommerce drafts with AI descriptions.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "phpunit": "vendor/bin/phpunit"
+    }
+}

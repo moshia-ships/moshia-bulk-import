@@ -1,0 +1,23 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build & release archives
+*.zip
+*.tar.gz
+
+# Secrets & local environment files (never commit)
+.env
+.env.*
+*.key
+*.pem
+wp-config.php
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log

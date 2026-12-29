@@ -1,0 +1,14 @@
+.git
+.github
+.gitattributes
+.gitignore
+.distignore
+README.md
+SECURITY.md
+composer.json
+composer.lock
+phpunit.xml
+tests
+vendor
+node_modules
+*.zip

@@ -1,0 +1,176 @@
+/*
+   Moshia — Admin Styles
+   Sits inside the WordPress admin panel.
+   Uses WP's own .widefat, .striped, .button classes and adds layout + status colours.
+*/
+
+/* Paste Form */
+.mosh-paste-form textarea {
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+/* Preview Table */
+.mosh-preview-table .mosh-editable {
+    width: 100%;
+    box-sizing: border-box;
+}
+.mosh-col-sku {
+    width: 100px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    color: #50575e;
+}
+
+/* Row states */
+.mosh-row-heading td {
+    background: #f0f0f1 !important;
+    font-style: italic;
+    color: #666;
+}
+.mosh-row-flagged td {
+    background: #fff8e5 !important;
+}
+
+/* Badges */
+.mosh-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    line-height: 1.6;
+}
+.mosh-badge-ok       { background: #d4edda; color: #155724; }
+.mosh-badge-warning  { background: #fff3cd; color: #856404; }
+.mosh-badge-heading  { background: #e2e3e5; color: #495057; }
+.mosh-badge-created  { background: #d4edda; color: #155724; }
+.mosh-badge-failed   { background: #f8d7da; color: #721c24; }
+.mosh-badge-skipped  { background: #e2e3e5; color: #495057; }
+
+/* Import Actions Bar */
+.mosh-import-actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Report Screen */
+.mosh-report-summary {
+    background: #f0f6fc;
+    border-left: 4px solid #2271b1;
+    padding: 12px 18px;
+    margin: 12px 0 20px;
+    font-size: 14px;
+    border-radius: 0 4px 4px 0;
+}
+.mosh-report-summary p {
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Colour-coded left border per outcome */
+.mosh-outcome-success td:first-child { border-left: 4px solid #00a32a; }
+.mosh-outcome-error td:first-child   { border-left: 4px solid #d63638; }
+.mosh-outcome-skipped td:first-child { border-left: 4px solid #a7aaad; }
+
+.mosh-report-actions {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+}
+
+/* AI Progress Bar (import + retry screens) */
+.mosh-ai-progress {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+}
+.mosh-ai-progress h3 {
+    margin: 0 0 12px;
+    font-size: 14px;
+}
+.mosh-progress-track {
+    background: #f0f0f1;
+    border-radius: 4px;
+    height: 12px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.mosh-progress-fill {
+    background: #2271b1;
+    height: 100%;
+    width: 0%;
+    border-radius: 4px;
+    transition: width .3s ease;
+}
+#mosh-progress-text {
+    margin: 0;
+    color: #50575e;
+    font-size: 13px;
+}
+.mosh-bg-note {
+    margin: 6px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1d2327;
+}
+.mosh-ai-progress .button {
+    margin-top: 10px;
+}
+
+/* First-run onboarding banner */
+.mosh-onboarding-notice {
+    margin: 10px 0 14px;
+}
+.mosh-onboarding-btn {
+    margin-left: 8px !important;
+    vertical-align: baseline !important;
+}
+
+/* Settings screen */
+.mosh-custom-model-wrap {
+    margin-top: 8px;
+}
+.mosh-test-result {
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: 600;
+    vertical-align: middle;
+}
+.mosh-test-result.is-ok {
+    color: #007017;
+}
+.mosh-test-result.is-error {
+    color: #b32d2e;
+}
+
+/* Utility */
+.mosh-hidden {
+    display: none !important;
+}
+
+/* Products list: AI Status column */
+.column-mosh_ai_status {
+    width: 200px;
+    line-height: 1.4;
+}
+.mosh-uncertain-hint {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #996800;
+    cursor: help;
+}
+.mosh-status-error {
+    color: #b32d2e;
+    font-size: 12px;
+}
