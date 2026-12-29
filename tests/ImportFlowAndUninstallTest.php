@@ -124,7 +124,7 @@ final class ImportFlowAndUninstallTest extends Moshia_Base_TestCase {
 
     public function testB28B29HeadersAndD4UninstallCleanup(): void {
         $main_file = (string) file_get_contents( MOSHIA_PLUGIN_DIR . 'moshia-bulk-import.php' );
-        $this->assertStringContainsString( 'Version: 1.1.1', $main_file );
+        $this->assertStringContainsString( 'Version: ' . MOSHIA_VERSION, $main_file );
         $this->assertStringContainsString( 'Requires Plugins: woocommerce', $main_file );
         $this->assertStringContainsString( 'WC tested up to: 11.4', $main_file );
 

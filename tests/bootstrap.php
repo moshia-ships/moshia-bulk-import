@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     define( 'ABSPATH', dirname( __DIR__ ) . '/' );
 }
 if ( ! defined( 'MOSHIA_VERSION' ) ) {
-    define( 'MOSHIA_VERSION', '1.1.1' );
+    define( 'MOSHIA_VERSION', '1.1.2' );
 }
 if ( ! defined( 'MOSHIA_PLUGIN_DIR' ) ) {
     define( 'MOSHIA_PLUGIN_DIR', dirname( __DIR__ ) . '/' );

@@ -5,7 +5,7 @@ Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 8.0
 Requires Plugins: woocommerce
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,8 @@ Up to 10 products per batch to prevent timeouts on shared hosting and avoid hitt
 
 == Changelog ==
 
+= 1.1.2 =
+* Compatibility: fixed PHP 8.0 and PHP 8.1 fatal parse error on AI provider connection checks (`bool|\WP_Error` instead of PHP 8.2's `true|\WP_Error`).
 = 1.1.1 =
 * Action Scheduler reliability: automatically unschedules pending background actions when a product finishes or fails permanently, preventing leftover past-due notices and double API calls on bulk regenerations.
 * Settings: added a zero-token **Test API Connection** button to verify your API key and selected model before importing, plus guided 60-second Gemini free-tier setup hints.
@@ -100,5 +102,5 @@ Up to 10 products per batch to prevent timeouts on shared hosting and avoid hitt
 
 == Upgrade Notice ==
 
-= 1.1.1 =
-Adds zero-token Test API Connection, automatic WooCommerce Product Brands assignment, first-run onboarding guidance, and prevents leftover Action Scheduler jobs or duplicate regeneration calls.
+= 1.1.2 =
+Fixes a PHP 8.0/8.1 compatibility error in AI provider connection checks. Recommended for all sites running PHP 8.0 or 8.1.

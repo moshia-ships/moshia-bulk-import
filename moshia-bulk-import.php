@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Moshia Bulk Import for WooCommerce
  * Description: Turn a raw pasted product list into reviewable draft products with continuous SKUs and AI descriptions.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Requires at least: 6.0
  * Requires PHP: 8.0
  * Requires Plugins: woocommerce
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'MOSHIA_VERSION',     '1.1.1' );
+define( 'MOSHIA_VERSION',     '1.1.2' );
 define( 'MOSHIA_PLUGIN_FILE', __FILE__ );
 define( 'MOSHIA_PLUGIN_DIR',  plugin_dir_path( __FILE__ ) );
 define( 'MOSHIA_PLUGIN_URL',  plugin_dir_url( __FILE__ ) );
