@@ -333,16 +333,16 @@ function wp_nonce_url( string $url, string $action = '' ): string { return add_q
 function wp_nonce_field( string $action, string $name = '_wpnonce' ): void { echo '<input type="hidden" name="' . esc_attr( $name ) . '" value="' . esc_attr( wp_create_nonce( $action ) ) . '" />'; }
 function check_admin_referer( string $action, string $query_arg = '_wpnonce' ): bool { return true; }
 function check_ajax_referer( string $action, string $query_arg = 'nonce' ): bool { return true; }
-function wp_die( string $msg ): never { throw new RuntimeException( 'wp_die: ' . $msg ); }
+function wp_die( string $msg ): void { throw new RuntimeException( 'wp_die: ' . $msg ); }
 function wp_safe_redirect( string $location ): void {
     Moshia_Test_State::$last_redirect = $location;
     throw new Moshia_Redirect_Exception( $location );
 }
-function wp_send_json_success( mixed $data = null ): never {
+function wp_send_json_success( mixed $data = null ): void {
     Moshia_Test_State::$last_json = [ 'success' => true, 'data' => $data ];
     throw new Moshia_Json_Exception( Moshia_Test_State::$last_json );
 }
-function wp_send_json_error( mixed $data = null ): never {
+function wp_send_json_error( mixed $data = null ): void {
     Moshia_Test_State::$last_json = [ 'success' => false, 'data' => $data ];
     throw new Moshia_Json_Exception( Moshia_Test_State::$last_json );
 }

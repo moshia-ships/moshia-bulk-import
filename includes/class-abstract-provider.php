@@ -38,7 +38,7 @@ abstract class Abstract_Provider implements AI_Provider {
     /**
      * Perform a lightweight zero-token model lookup to verify the API key and model ID.
      */
-    abstract protected function check_connection(): true|\WP_Error;
+    abstract protected function check_connection(): bool|\WP_Error;
 
     /**
      * Verify that the configured API key and model ID are accepted by the provider.

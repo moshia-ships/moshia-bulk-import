@@ -64,7 +64,7 @@ final class Claude_Provider extends Abstract_Provider {
         return (string) $data['content'][0]['text'];
     }
 
-    protected function check_connection(): true|\WP_Error {
+    protected function check_connection(): bool|\WP_Error {
         $endpoint = 'https://api.anthropic.com/v1/models/' . rawurlencode( $this->model );
         $response = wp_remote_get( $endpoint, [
             'timeout' => 15,
